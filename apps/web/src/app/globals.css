@@ -1,0 +1,55 @@
+@import "tailwindcss/base";
+@import "tailwindcss/components";
+@import "tailwindcss/utilities";
+
+@layer base {
+  body {
+    @apply bg-dark-950 text-gray-100;
+  }
+}
+
+@layer components {
+  .card {
+    @apply rounded-lg bg-dark-800 p-4 shadow-lg border border-dark-700;
+  }
+
+  .card-lg {
+    @apply rounded-xl bg-dark-800 p-6 shadow-xl border border-dark-700;
+  }
+
+  .btn {
+    @apply px-4 py-2 rounded-lg font-medium transition-all duration-200 flex items-center justify-center gap-2;
+  }
+
+  .btn-primary {
+    @apply btn bg-accent-600 hover:bg-accent-700 text-white disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .btn-secondary {
+    @apply btn bg-dark-700 hover:bg-dark-600 text-gray-100 border border-dark-600;
+  }
+
+  .btn-icon {
+    @apply btn-primary p-3 w-12 h-12 rounded-full;
+  }
+
+  .gesture-badge {
+    @apply inline-flex items-center gap-2 px-3 py-1 rounded-full text-sm font-semibold bg-accent-500/20 text-accent-300 border border-accent-500/30;
+  }
+
+  .device-toggle {
+    @apply relative inline-flex items-center cursor-pointer h-8 w-14 rounded-full bg-dark-700 transition-colors;
+  }
+
+  .device-toggle.active {
+    @apply bg-accent-600;
+  }
+
+  .device-toggle::after {
+    @apply content-[''] absolute left-1 top-1 bg-white w-6 h-6 rounded-full transition-transform;
+  }
+
+  .device-toggle.active::after {
+    @apply translate-x-6;
+  }
+}

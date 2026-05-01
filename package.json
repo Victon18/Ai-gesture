@@ -1,0 +1,24 @@
+{
+  "name": "gesture-control-smart-home",
+  "version": "1.0.0",
+  "description": "Full-stack gesture control smart home system using Turborepo",
+  "private": true,
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "turbo run dev --parallel",
+    "build": "turbo run build",
+    "lint": "turbo run lint",
+    "format": "prettier --write \"**/*.{ts,tsx,json,md}\"",
+    "clean": "turbo run clean && rm -rf node_modules",
+    "api": "turbo run dev --filter=@gesture/api",
+    "web": "turbo run dev --filter=@gesture/web"
+  },
+  "devDependencies": {
+    "prettier": "^3.0.0",
+    "turbo": "^2.9.7"
+  },
+  "packageManager": "npm@10.0.0"
+}

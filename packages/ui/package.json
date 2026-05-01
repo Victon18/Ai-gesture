@@ -1,0 +1,10 @@
+{
+  "name": "@gesture/ui",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Shared UI components for Gesture Control Smart Home",
+  "scripts": {
+    "lint": "echo 'No lint configured'",
+    "clean": "rm -rf dist"
+  }
+}
